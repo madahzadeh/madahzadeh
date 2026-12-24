@@ -1,30 +1,38 @@
 # Dr. Reza Madahzadeh
 
-**Founder, iEquity AI · Business Strategy & Digital Products · Mobile, Web & AI Automation**
+**Founder, iEquity AI · Product Architecture · Mobile Apps, AI & API Integrations**
 
-I help founders and experts turn complex decisions into focused business strategies, distinctive brands, and useful digital products. Based in Yerevan and working internationally, I connect strategy and product architecture with hands-on delivery through **[iEquity AI](https://iequity.co/)**.
+Based in Yerevan, Armenia, I build mobile and web products that solve practical business problems. Through **[iEquity AI](https://iequity.co/)**, I connect product strategy with architecture, implementation, testing and release.
 
 My work spans iOS and Android applications, custom web platforms, backend/API integrations, AI-enabled workflows, multilingual experiences, and technical SEO. My personal advisory work covers business strategy, brand positioning, and Armenia market entry: **[madahzadeh.com](https://madahzadeh.com/)**.
 
 ## Core capabilities
 
 - **Mobile products:** Flutter, Swift, SwiftUI, React Native/Expo, iOS, and Android
-- **AI automation:** LLM integrations, workflow automation, approval systems, and human-in-the-loop operations
-- **Backend & APIs:** Supabase, REST APIs, WordPress integrations, and Cloudflare services
+- **Applied AI:** LLM and image-processing API integrations, virtual try-on, recommendation workflows, approval systems and human-in-the-loop operations
+- **Backend & APIs:** PHP/Laravel, Supabase, REST APIs, WordPress integrations and Cloudflare services
 - **Web architecture:** WordPress, Next.js, SaaS interfaces, multilingual platforms, and PWAs
 - **Technical SEO:** crawlability, structured content, international SEO, performance, and scalable page architecture
 
+## Featured product work
+
+**[LUNVIQA](https://lunviqa.com/)** — a published AI personal stylist and smart wardrobe. The 2.2.0 iOS listing includes virtual fitting, budget-aware Discover comparisons, product QR codes and outfit planning. The separate **[LUNVIQA Business demo](https://lunviqa.com/business/)** illustrates inventory-aware styling, complementary items, branch stock and basket comparisons using sample data. Retail connections are scoped pilot projects, not automatic consumer-app access or proven commercial results.
+
+**[Armanestan](https://armanestan.org/armanestan-app/)** — a cross-platform Flutter app backed by a Laravel API. Public Armenia guides sit alongside authenticated customer case management, notifications and service workflows.
+
+**[School Mystery](https://iequity.co/school-mystery/)** — an offline Armenian educational puzzle game designed for classroom use, published on Android.
+
 ## Published mobile products
 
-Published products across the App Store and Google Play. Forexco Desk is now also available on iPhone and iPad; its App Store release was verified on November 12, 2026.
+Selected products distributed through the App Store and Google Play. Availability varies by platform and region; the links below indicate the published listings.
 
 | Product | Product focus | App Store | Google Play |
 | --- | --- | --- | --- |
-| **[School Mystery · Դպրոցի գաղտնիքը](https://iequity.co/school-mystery/)** | Offline Armenian classroom game where three teams solve clues to uncover a secret code | Coming soon | [Android](https://play.google.com/store/apps/details?id=co.iequity.schoolmystery) |
-| **[LUNVIQA](https://lunviqa.com/)** | Personal stylist for building outfits around a favourite garment, an occasion and the clothes already in your wardrobe | [iOS](https://apps.apple.com/app/lunviqa/id6836941937) | [Android](https://play.google.com/store/apps/details?id=com.lunviqa.stylist) |
+| **[LUNVIQA](https://lunviqa.com/)** | AI stylist and smart wardrobe with occasion-based outfit planning, budget comparison, virtual try-on and sample looks | [iOS](https://apps.apple.com/app/lunviqa/id6836941937) | [Android](https://play.google.com/store/apps/details?id=com.lunviqa.stylist) |
+| **[Armanestan](https://armanestan.org/armanestan-app/)** | Persian-first travel and services app with authenticated client portal, case tracking, notifications and payment information | [iOS](https://apps.apple.com/us/app/armanestan/id6801824712) | [Android](https://play.google.com/store/apps/details?id=org.armanestan.app) |
+| **[School Mystery · Դպրոցի գաղտնիքը](https://iequity.co/school-mystery/)** | Offline Armenian classroom game where three teams solve clues to uncover a secret code | Not yet publicly available | [Android](https://play.google.com/store/apps/details?id=co.iequity.schoolmystery) |
 | **[Madahzadeh](https://madahzadeh.ir/#madahzadeh-app)** | Persian-language AI decision companion using the Four Capitals framework: financial, reputational, time, and geographic capital | [iOS](https://apps.apple.com/us/app/madahzadeh/id6806851214) | — |
 | **[Stido](https://stido.org/app/)** | Family activities, a local journal, and educational guidance for parents | [iOS](https://apps.apple.com/us/app/stido/id6818495074) | [Android](https://play.google.com/store/apps/details?id=org.stido.stido) |
-| **[Armanestan](https://armanestan.org/armanestan-app/)** | Persian-first guide to services, travel, and everyday life in Armenia | [iOS](https://apps.apple.com/us/app/armanestan/id6801824712) | [Android](https://play.google.com/store/apps/details?id=org.armanestan.app) |
 | **[HayTalk: Learn Armenian](https://armanestan.org/haytalk/)** | Armenian language learning and practical conversation | [iOS](https://apps.apple.com/us/app/haytalk-learn-armenian/id6801182380) | [Android](https://play.google.com/store/apps/details?id=org.armanestan.haytalk) |
 | **[Vardzo](https://vardzo.com/en/listings)** | Multilingual long-term rental discovery in Yerevan | [iOS](https://apps.apple.com/us/app/vardzo/id6798527388) | [Android](https://play.google.com/store/apps/details?id=co.iequity.vardzo) |
 | **[Relokit: Tax Residency Days](https://relokit.co/)** | Presence-day tracking, permit dates, and deadline reminders | [iOS](https://apps.apple.com/us/app/relokit-tax-residency-days/id6796342291) | [Android](https://play.google.com/store/apps/details?id=co.iequity.relokit) |
